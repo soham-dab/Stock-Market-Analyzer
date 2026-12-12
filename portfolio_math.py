@@ -49,7 +49,7 @@ weights = pd.Series(
 )
 
 # Portfolio variance
-portfolio_variance = weights @ covariance_matrix @ weights
+portfolio_variance = weights.T @ covariance_matrix @ weights
 
 # Portfolio volatility
 portfolio_volatility = np.sqrt(portfolio_variance)
